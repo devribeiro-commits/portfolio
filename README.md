@@ -48,6 +48,6 @@ Cada pasta tem README próprio, com problema, solução, stack e como rodar / im
 
 ## Contato
 
-- E-mail: guilhermeribeiro.job@gmail.com
+- E-mail: guilherme.dev.ribeiro@gmail.com
 - Local: Bauru-SP
-- Disponibilidade: remoto, escala 12x36 diurna
+- Disponibilidade: remoto, PJ, freela (Trabalho CLT 12x36 então preciso fazer os projetos no tempo livre) Dependendo do projeto consigo conciliar junto com a minha jornada CLT.
