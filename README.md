@@ -2,7 +2,7 @@
 
 Operador NOC | Monitoramento e Observabilidade | Suporte Técnico N1
 
-Bauru-SP · guilhermeribeiro.job@gmail.com
+Bauru-SP · guilherme.dev.ribeiro@gmail.com
 
 Olá! Sou Operador NOC, com experiência em monitoramento de infraestrutura, tratamento de incidentes e suporte técnico. Trabalho com Zabbix, Grafana, SonicWall, GLPI (Verdana) e ferramentas de NOC, com foco em continuidade dos serviços, triagem, escalonamento e documentação.
 
