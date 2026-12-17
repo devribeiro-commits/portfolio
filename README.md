@@ -29,6 +29,7 @@ Estou cursando Tecnólogo em Segurança da Informação na Unimar (EaD), com pre
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [torre-handover-report](./torre-handover-report/) | Automação da passagem de turno do NOC: lê os incidentes EscTP e PD pela API da Torre de Controle e monta o handover formatado no bloco do operador, com backup e confirmação antes de gravar — em uso real no turno | Python (biblioteca padrão), Batch, API REST/SSE |
 | [zabbix-ack-automation](./zabbix-ack-automation/) | Automação de ACK de alertas no Zabbix, em produção desde jul/2026 | Python, Batch, Zabbix API |
 | [ponto-userscript](./ponto-userscript/) | Userscript de controle de ponto, com lembretes automáticos de marcação de turno | JavaScript, Tampermonkey |
 | [whatsapp-agent-n8n](./whatsapp-agent-n8n/) | Agente de atendimento no WhatsApp com n8n + OpenAI | n8n, OpenAI, Google Agenda, Google Sheets |
